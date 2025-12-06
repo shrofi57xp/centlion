@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+    <title>crud</title>
+</head>
+<body>
+    <div class="crud">
+        <div class="head">
+           <h1>crud</h1>
+            <p>porject of son mansour</p>
+        </div>
+        <div class="input">
+            <input onkeyup="searchData(this.id)" type="text" id="title" placeholder="title">
+            <div class="price">
+                <input  onkeyup="getTotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="getTotal()" type="number" id="texes" placeholder="texes">                
+                <input onkeyup="getTotal()" type="number"  id="ads" placeholder="ads">
+                <input onkeyup="getTotal()" type="number"  id="discount" placeholder="discunt">
+                <small id="total"></small>
+            </div>
+            <input type="number" id="count" placeholder="count">
+            <input onkeyup="searchData(this.id)" type="text" id="category" placeholder="category">
+            <button id="create">create</button>
+
+        </div>
+        <div class="output">
+            <div class="search">
+                <input onkeyup="searchData(this.id)" type="text" id="search" placeholder="search">
+                <div class="man">
+                    <button onclick="searchData(this.id)" id="searchTitle">search by title</button>
+                    <button onclick="searchData(this.id)" id="searchCategory">search by category</button>
+                </div>
+                
+            </div>
+        </div>
+        <table>
+            <tr>
+                <th>id</th>
+                <th>title</th>
+                <th>price</th>
+                <th>texes</th>
+                <th>ads</th>
+                <th>discount</th>
+                <th>total</th>
+                <th>category</th>
+                <th>update</th>        
+                <th>delete</th>
+            </tr>
+            <tbody id="tbody">
+               
+                
+            </tbody>
+        </table>
+        <div id="deletall"></div>
+    </div>
+    <div class="head"><a href="#"> <marquee>create by centlion</marquee></a></div>
+    <script src="script.js"></script>
+</body>
+</html>
